@@ -1,0 +1,10 @@
+name: time-series-dashboard
+title:
+username: whitehouse-sunypoly
+account: whitehouse-sunypoly
+server: shinyapps.io
+hostUrl: https://api.shinyapps.io/v1
+appId: 17333486
+bundleId: 11976255
+url: https://whitehouse-sunypoly.shinyapps.io/time-series-dashboard/
+version: 1
